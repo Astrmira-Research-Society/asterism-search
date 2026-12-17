@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Asterism ⁂</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <svg class="symbols" width="0" height="0" aria-hidden="true">
+      <defs>
+        <path
+          id="st"
+          d="M0-12C.8-3 1-1 10 0 1.5.8.8 2 0 12-1 2-1.5.8-10 0-1-.8-.9-3 0-12Z M-6-6 0-2 6-6 2 0 6 6 0 2-6 6-2 0Z"
+          fill-rule="nonzero"
+        />
+        <symbol id="brand" viewBox="0 0 42 43">
+          <use href="#st" x="21" y="12" />
+          <use href="#st" x="10" y="30" />
+          <use href="#st" x="32" y="30" />
+        </symbol>
+        <symbol id="arr" viewBox="0 0 24 24">
+          <path d="M2 12h19m-7-7 7 7-7 7" />
+        </symbol>
+        <symbol id="ext" viewBox="0 0 24 24">
+          <path d="M5 19 19 5M6 5h13v13" />
+        </symbol>
+        <symbol id="lens" viewBox="0 0 24 24">
+          <circle cx="10.4" cy="10.4" r="7.8" />
+          <path d="m16 16 6 6" />
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24">
+          <path d="M5 5l14 14M5 19 19 5" />
+        </symbol>
+        <symbol id="sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4.7" />
+          <path
+            d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2m-16 0 2-2M18 6l2-2"
+          />
+        </symbol>
+        <symbol id="moon" viewBox="0 0 24 24">
+          <path d="M9 2a10 10 0 1 0 13 13A10 10 0 0 1 9 2Z" />
+        </symbol>
+        <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7" /></symbol>
+        <symbol id="copy" viewBox="0 0 24 24">
+          <rect x="8" y="8" width="12" height="13" rx="1" />
+          <path d="M15 5V3H3v13h2" />
+        </symbol>
+        <symbol id="book" viewBox="0 0 24 24">
+          <path
+            d="M12 6C8 4 5 4 2 4v14c3 0 6 0 10 2 4-2 7-2 10-2V4c-3 0-6 0-10 2v14"
+          />
+        </symbol>
+        <symbol id="file" viewBox="0 0 24 24">
+          <path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8m-8 4h6" />
+        </symbol>
+      </defs>
+    </svg>
+    <header class="wrap">
+      <button id="home" class="word">
+        <svg aria-hidden="true"><use href="#brand" /></svg>Asterism
+      </button>
+      <nav>
+        <button id="about"></button><span class="rule"></span
+        ><button id="lang"></button><button id="theme"></button>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section id="hero">
+        <div id="intro">
+          <h1></h1>
+          <div id="sub" lang="en"></div>
+        </div>
+        <div id="art"></div>
+        <div id="lookup">
+          <form role="search">
+            <svg class="icon glass"><use href="#lens" /></svg
+            ><input
+              id="query"
+              type="text"
+              autocomplete="off"
+              spellcheck="false"
+            /><button id="reset" type="button" hidden>
+              <svg class="icon"><use href="#close" /></svg></button
+            ><kbd>/</kbd
+            ><button id="submit" type="submit">
+              <svg class="icon"><use href="#arr" /></svg>
+            </button>
+          </form>
+          <div id="examples"></div>
+        </div>
+      </section>
+      <section id="library" aria-labelledby="heading">
+        <div class="tools">
+          <h2 id="heading"></h2>
+          <div class="filters">
+            <label
+              ><select id="mode"></select
+              ><svg class="icon"><use href="#down" /></svg></label
+            ><span class="rule"></span
+            ><label
+              ><select id="scope"></select
+              ><svg class="icon"><use href="#down" /></svg></label
+            ><span class="rule"></span
+            ><label
+              ><select id="kind"></select
+              ><svg class="icon"><use href="#down" /></svg
+            ></label>
+          </div>
+        </div>
+        <div id="summary" role="status"></div>
+        <div id="notice" role="alert"></div>
+        <div id="list"></div>
+        <div id="more"></div>
+      </section>
+      <footer>
+        <span>Asterism &nbsp; ⁂ &nbsp; <span id="local"></span></span
+        ><a href="/api/info"
+          >API <svg class="icon"><use href="#ext" /></svg
+        ></a>
+      </footer>
+    </main>
+    <dialog id="reader" aria-labelledby="rtitle"></dialog>
+    <dialog id="info" aria-labelledby="ititle"></dialog>
+    <script src="/plate.js"></script>
+    <script src="/assets/katex.min.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

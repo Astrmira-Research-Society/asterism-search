@@ -1,0 +1,46 @@
+{
+  "name": "Astrmira Research Society · Excerpt",
+  "zh": "星芒研究社文献节选",
+  "examples": [
+    [
+      "ordinary_binary_three_reduction",
+      "ordinary_binary_three_reduction"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "25297734",
+      "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+      "zh": "三对词的波斯特对应问题不可判定",
+      "authors": [
+        "Xu Cao",
+        "Wenxuan Xiao"
+      ],
+      "date": "2026-12-16",
+      "doi": "10.5281/zenodo.25297734",
+      "url": "https://astrmira.org/papers/25297734/",
+      "sourceUrl": "https://zenodo.org/records/25297734",
+      "pdf": "https://astrmira.org/papers/25297734/paper.pdf",
+      "license": "cc-by-4.0",
+      "versions": [
+        {
+          "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+          "date": "2026-12-16",
+          "version": "1.0",
+          "doi": "10.5281/zenodo.25297734",
+          "url": "https://zenodo.org/records/25297734"
+        }
+      ],
+      "textSource": "typeset",
+      "blocks": [
+        {
+          "text": "The archive includes the sources and recorded checks. The literal endpoint is in computability/Literal.lean. Its theorem ordinary_binary_three_reduction exposes the reduction and ordinary_binary_three asserts undecidability. The target is a predicate on lists of pairs of lists of bits. A witness is a nonempty list of natural indices, each in range. Thus correctness includes translation between the internal constructors and actual indices. The file review/Expected.lean specifies the interface independently of the compiler. The alternative fuel and diagonal argument is in review/Decode.lean. The supplied one-file assembly instructions use Lean and mathlib v4.35.0. Two-pair decidability is used externally only in the threshold statement.",
+          "section": "Formal verification",
+          "anchor": "para-117",
+          "page": null,
+          "kind": "body"
+        }
+      ]
+    }
+  ]
+}

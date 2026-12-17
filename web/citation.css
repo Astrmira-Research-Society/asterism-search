@@ -1,0 +1,129 @@
+@font-face {
+  font-family: Reader;
+  src: url(/assets/newsreader.woff2);
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Inter;
+  src: url(/assets/inter.woff2);
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --paper: #faf9f5;
+  --ink: #192f40;
+  --text: #465f6f;
+  --line: #cfd6d6;
+  --accent: #996529;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0e1720;
+    --ink: #edf1f1;
+    --text: #a6baca;
+    --line: #30404e;
+    --accent: #dfba8d;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  margin: auto;
+  width: min(90%, 1000px);
+  font:
+    21px/1.65 Reader,
+    Georgia,
+    serif;
+  overflow-wrap: anywhere;
+}
+main {
+  max-width: 745px;
+  margin: clamp(40px, 6vw, 88px) auto;
+}
+header,
+footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+header {
+  margin-top: 28px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  font-size: 30px;
+  letter-spacing: -0.045em;
+}
+small,
+footer,
+a {
+  font:
+    14px/1.7 Inter,
+    sans-serif;
+  letter-spacing: 0;
+  color: var(--text);
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 0.42em;
+}
+h1,
+h2 {
+  font-weight: 500;
+  text-wrap: pretty;
+}
+h1 {
+  font-size: clamp(29px, 4vw, 44px);
+  letter-spacing: -0.022em;
+  line-height: 1.16;
+  margin: 0 0 19px;
+}
+h2 {
+  font-size: 25px;
+  line-height: 1.35;
+}
+blockquote {
+  white-space: pre-line;
+  border-left: 2px solid var(--accent);
+  padding-left: 22px;
+  margin: 1em 0 1em -24px;
+}
+p {
+  color: var(--text);
+  font-size: 0.94em;
+}
+code {
+  font:
+    0.82em/1.65 Consolas,
+    monospace;
+}
+math {
+  max-width: 100%;
+  overflow: auto;
+  font-size: 0.93em;
+}
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 32px 0;
+}
+.digest {
+  font:
+    12px/1.7 Consolas,
+    monospace;
+}
+@media (max-width: 820px) {
+  blockquote {
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  body {
+    font-size: 19px;
+  }
+}
